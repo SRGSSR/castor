@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/comScore/Comscore-Swift-Package-Manager.git",
       "state" : {
-        "revision" : "a375bfe4f686b1d329fa2f028b92cf856687c81e",
-        "version" : "6.18.0"
+        "revision" : "55e19e422c983edc5e521949da6491eba2430ddc",
+        "version" : "6.19.0"
       }
     },
     {
@@ -60,8 +60,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/CommandersAct/iOSV5-spm.git",
       "state" : {
-        "revision" : "e28f6bcb00d15d9ca113d45074bab27ddb853e1e",
-        "version" : "5.5.1"
+        "revision" : "7f1db401cbe5170508d9ab15ca6960ebaccda1a2",
+        "version" : "5.6.0"
       }
     },
     {
@@ -78,8 +78,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/SRGSSR/pillarbox-apple",
       "state" : {
-        "branch" : "main",
-        "revision" : "6d2281d02e5e9d0f5a49278e7486dd4981a10158"
+        "revision" : "eb320eba95c9f20d924d75feef37b262369f5ea2",
+        "version" : "20.1.0"
       }
     },
     {
