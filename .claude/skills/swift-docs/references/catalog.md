@@ -78,9 +78,8 @@ Control the pace at which content is played.
 
 ## Symbol link disambiguation
 
-When a symbol is overloaded, a plain link is ambiguous and DocC emits a warning. The repo uses two styles:
+When a symbol is overloaded, a plain link is ambiguous and DocC emits a warning. Disambiguate with the type signature, which stays readable: ``` ``SwiftUICore/View/supportsCast(_:with:)-(_,CastDelegate)`` ```, ``` ``url(_:configuration:metadata:customData:)-(_,_,_,T)`` ```.
 
-- Type-signature disambiguation (preferred, readable): ``` ``SwiftUICore/View/supportsCast(_:with:)-(_,CastDelegate)`` ```, ``` ``url(_:configuration:metadata:customData:)-(_,_,_,T)`` ```
-- Hash suffix (legacy; avoid in new docs): ``` ``CastAsset/url(_:configuration:metadata:customData:)-6xskn`` ```
+Don't use DocC's hash suffixes (`-6xskn`): they're unreadable and change when the signature does.
 
 Extensions on SwiftUI's `View` are linked through `SwiftUICore/View/...`.
