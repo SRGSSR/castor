@@ -199,7 +199,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Transmetter a"
+            "value" : "Transmetter sur"
           }
         }
       }
@@ -228,7 +228,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Controllescha tia rait Wi-Fi ed assicurati che l’access al rait local saja activà."
+            "value" : "Controllai Vossa rait da WLAN e verifitgai che l’access a la rait locala saja activà."
           }
         }
       }
@@ -286,7 +286,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Conness cun %@"
+            "value" : "Collià cun %@"
           }
         }
       }
@@ -315,7 +315,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Connectar cun %@"
+            "value" : "Colliar cun %@"
           }
         }
       }
@@ -344,7 +344,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Connecta cun in apparat Cast"
+            "value" : "Colliar cun in apparat"
           }
         }
       }
@@ -663,7 +663,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Administra la sesida da Cast"
+            "value" : "Administrescha la transmissiun"
           }
         }
       }
@@ -808,7 +808,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Betg en reproducziun"
+            "value" : "Na vegn betg reproducì"
           }
         }
       }
@@ -953,7 +953,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reproducziun"
+            "value" : "Play"
           }
         }
       }
@@ -1069,7 +1069,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Repeter, Tut"
+            "value" : "Repeter, tut"
           }
         }
       }
@@ -1098,7 +1098,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Repeter, Deactivà"
+            "value" : "Repeter, deactivà"
           }
         }
       }
@@ -1127,7 +1127,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Repeter, In"
+            "value" : "Repeter, in"
           }
         }
       }
@@ -1359,7 +1359,7 @@
         "rm" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Volum"
+            "value" : "Volumen"
           }
         }
       }
